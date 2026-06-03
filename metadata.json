@@ -1,0 +1,6 @@
+{
+  "name": "Ujima Pride",
+  "description": "Ethical AI Lending Dashboard with Workflow Monitoring, Fairness Analytics, Member Queue, and TRAIL Memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
